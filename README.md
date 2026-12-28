@@ -59,3 +59,7 @@ SMTP token of the message stream, so that no stream header is needed.
   is now `AI_OPENAI_API_KEY`.
 * The template is not in Coolify's catalog: Coolify asks for 1,000 GitHub stars
   upstream and has paused outside template contributions.
+
+## License
+
+[GPL-2.0-or-later](LICENSE), as OpenKB itself.
